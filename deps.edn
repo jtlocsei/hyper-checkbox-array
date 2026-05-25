@@ -1,0 +1,4 @@
+{:paths ["src"]
+ :deps {org.clojure/clojure {:mvn/version "1.12.3"}
+        dynamic-alpha/hyper {:git/url "https://github.com/dynamic-alpha/hyper"
+                             :git/sha "c84c52da62e7e2d93f6af38ae82cc236baaf2234"}}}
