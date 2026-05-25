@@ -4,7 +4,7 @@
 
 (defn page
   [_]
-  (let [ids* (h/signal :ids #_[] ["", "", ""])]
+  (let [ids* (h/signal :ids [] #_["", "", ""])]
     [:main
      [:h1 "Hyper checkbox array repro"]
      [:p "Click a checkbox and watch the signal dump below."]
